@@ -16,6 +16,18 @@ it('lists projects with their task count', function () {
         ->assertJsonPath('data.0.tasks_count', 2);
 });
 
+it('lists projects with their done task count', function () {
+    Project::factory()
+        ->has(Task::factory()->count(2))
+        ->has(Task::factory()->count(3)->done())
+        ->create();
+
+    getJson('/api/projects')
+        ->assertOk()
+        ->assertJsonPath('data.0.tasks_count', 5)
+        ->assertJsonPath('data.0.done_tasks_count', 3);
+});
+
 it('creates a project', function () {
     postJson('/api/projects', ['name' => 'Beta'])
         ->assertCreated()
