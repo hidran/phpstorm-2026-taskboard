@@ -21,4 +21,9 @@ class Project extends Model
     {
         return $this->hasMany(Task::class);
     }
+
+    public function doneTasksCount(): int
+    {
+        return $this->tasks->where('done', true)->count();
+    }
 }
