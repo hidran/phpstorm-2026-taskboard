@@ -1,6 +1,6 @@
 # Taskboard
 
-The sample application of the video course **PhpStorm 2026: AI Agents, Laravel, Docker and Xdebug**: a small JSON API
+The sample application of the video course **PhpStorm Masterclass: AI Agents, Laravel, Docker and Xdebug**: a small JSON API
 for projects and their tasks, built with Laravel 13 and PHP 8.5 and tested with Pest.
 
 ## Run it
