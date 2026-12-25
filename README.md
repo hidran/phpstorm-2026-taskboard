@@ -8,8 +8,8 @@ for projects and their tasks, built with Laravel 13 and PHP 8.5 and tested with 
 You need PHP 8.5 or later and Composer.
 
 ```bash
-git clone https://github.com/hidran/phpstorm-2026-taskboard.git
-cd phpstorm-2026-taskboard
+git clone https://github.com/hidran/phpstorm-taskboard.git
+cd phpstorm-taskboard
 composer install
 cp .env.example .env
 php artisan key:generate
