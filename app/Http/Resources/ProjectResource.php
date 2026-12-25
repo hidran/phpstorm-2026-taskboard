@@ -19,6 +19,7 @@ class ProjectResource extends JsonResource
             'name' => $this->name,
             'description' => $this->description,
             'tasks_count' => $this->whenCounted('tasks'),
+            'done_tasks_count' => $this->doneTasksCount(),
             'tasks' => TaskResource::collection($this->whenLoaded('tasks')),
         ];
     }
